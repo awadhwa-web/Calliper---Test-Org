@@ -1,0 +1,14 @@
+.slds-combobox_container {
+    margin-bottom: 1.1rem;
+}
+
+.slds-grid {
+    display: flex;
+    align-content: center;
+    align-items: center;
+}
+
+.modal-body {
+    /* height: 30rem; */
+    overflow-y: auto;
+}

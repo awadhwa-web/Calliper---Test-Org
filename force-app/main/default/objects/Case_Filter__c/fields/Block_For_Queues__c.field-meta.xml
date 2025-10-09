@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Block_For_Queues__c</fullName>
+    <label>Block For Queues</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IT &amp; Engineering</fullName>
+                <default>false</default>
+                <label>IT &amp; Engineering</label>
+            </value>
+            <value>
+                <fullName>HLS</fullName>
+                <default>false</default>
+                <label>HLS</label>
+            </value>
+            <value>
+                <fullName>SLED</fullName>
+                <default>false</default>
+                <label>SLED</label>
+            </value>
+            <value>
+                <fullName>TalentProcure</fullName>
+                <default>false</default>
+                <label>TalentProcure</label>
+            </value>
+            <value>
+                <fullName>GTC</fullName>
+                <default>false</default>
+                <label>GTC</label>
+            </value>
+            <value>
+                <fullName>VOP</fullName>
+                <default>false</default>
+                <label>VOP</label>
+            </value>
+            <value>
+                <fullName>Shared Services</fullName>
+                <default>false</default>
+                <label>Shared Services</label>
+            </value>
+            <value>
+                <fullName>AP - Unassigned</fullName>
+                <default>false</default>
+                <label>AP - Unassigned</label>
+            </value>
+            <value>
+                <fullName>America Division</fullName>
+                <default>false</default>
+                <label>America Division</label>
+            </value>
+            <value>
+                <fullName>Audits - Unassigned</fullName>
+                <default>false</default>
+                <label>Audits - Unassigned</label>
+            </value>
+            <value>
+                <fullName>Bangalore Division</fullName>
+                <default>false</default>
+                <label>Bangalore Division</label>
+            </value>
+            <value>
+                <fullName>C-VMS Division</fullName>
+                <default>false</default>
+                <label>C-VMS Division</label>
+            </value>
+            <value>
+                <fullName>C2C Division</fullName>
+                <default>false</default>
+                <label>C2C Division</label>
+            </value>
+            <value>
+                <fullName>Canada Division</fullName>
+                <default>false</default>
+                <label>Canada Division</label>
+            </value>
+            <value>
+                <fullName>Canada Payroll Division</fullName>
+                <default>false</default>
+                <label>Canada Payroll Division</label>
+            </value>
+            <value>
+                <fullName>Direct - IT Division</fullName>
+                <default>false</default>
+                <label>Direct - IT Division</label>
+            </value>
+            <value>
+                <fullName>GTC Division</fullName>
+                <default>false</default>
+                <label>GTC Division</label>
+            </value>
+            <value>
+                <fullName>GTC IT Engineering Division</fullName>
+                <default>false</default>
+                <label>GTC IT Engineering Division</label>
+            </value>
+            <value>
+                <fullName>GTC Life Sciences Division</fullName>
+                <default>false</default>
+                <label>GTC Life Sciences Division</label>
+            </value>
+            <value>
+                <fullName>Government Services Division</fullName>
+                <default>false</default>
+                <label>Government Services Division</label>
+            </value>
+            <value>
+                <fullName>IBA Division</fullName>
+                <default>false</default>
+                <label>IBA Division</label>
+            </value>
+            <value>
+                <fullName>IT Engineering Group Division</fullName>
+                <default>false</default>
+                <label>IT Engineering Group Division</label>
+            </value>
+            <value>
+                <fullName>India Division</fullName>
+                <default>false</default>
+                <label>India Division</label>
+            </value>
+            <value>
+                <fullName>LI Staffing Division</fullName>
+                <default>false</default>
+                <label>LI Staffing Division</label>
+            </value>
+            <value>
+                <fullName>Life Sciences Division</fullName>
+                <default>false</default>
+                <label>Life Sciences Division</label>
+            </value>
+            <value>
+                <fullName>Life Sciences Group Division</fullName>
+                <default>false</default>
+                <label>Life Sciences Group Division</label>
+            </value>
+            <value>
+                <fullName>Lime Canada Division</fullName>
+                <default>false</default>
+                <label>Lime Canada Division</label>
+            </value>
+            <value>
+                <fullName>Lime US Division</fullName>
+                <default>false</default>
+                <label>Lime US Division</label>
+            </value>
+            <value>
+                <fullName>PRM Division</fullName>
+                <default>false</default>
+                <label>PRM Division</label>
+            </value>
+            <value>
+                <fullName>PRMCAN Division</fullName>
+                <default>false</default>
+                <label>PRMCAN Division</label>
+            </value>
+            <value>
+                <fullName>PRMUW Division</fullName>
+                <default>false</default>
+                <label>PRMUW Division</label>
+            </value>
+            <value>
+                <fullName>Pared Division</fullName>
+                <default>false</default>
+                <label>Pared Division</label>
+            </value>
+            <value>
+                <fullName>Payment Recovery - Unassigned</fullName>
+                <default>false</default>
+                <label>Payment Recovery - Unassigned</label>
+            </value>
+            <value>
+                <fullName>Payroll (Chetna S) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Chetna S) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Dominion Energy) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Dominion Energy) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Doug P) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Doug P) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Jay Westbrook) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Jay Westbrook) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Jen B) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Jen B) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Joy Pastor) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Joy Pastor) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Kay Ring) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Kay Ring) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Kevin Callanan) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Kevin Callanan) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Namrata Anand) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Namrata Anand) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Nick Ouillette) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Nick Ouillette) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll (Sonika Sardana) Division</fullName>
+                <default>false</default>
+                <label>Payroll (Sonika Sardana) Division</label>
+            </value>
+            <value>
+                <fullName>Payroll - Unassigned</fullName>
+                <default>false</default>
+                <label>Payroll - Unassigned</label>
+            </value>
+            <value>
+                <fullName>Q1</fullName>
+                <default>false</default>
+                <label>Q1</label>
+            </value>
+            <value>
+                <fullName>Quarantine</fullName>
+                <default>false</default>
+                <label>Quarantine</label>
+            </value>
+            <value>
+                <fullName>QuickBooks Division</fullName>
+                <default>false</default>
+                <label>QuickBooks Division</label>
+            </value>
+            <value>
+                <fullName>SLED Division</fullName>
+                <default>false</default>
+                <label>SLED Division</label>
+            </value>
+            <value>
+                <fullName>Service Case</fullName>
+                <default>false</default>
+                <label>Service Case</label>
+            </value>
+            <value>
+                <fullName>VMS Division</fullName>
+                <default>false</default>
+                <label>VMS Division</label>
+            </value>
+            <value>
+                <fullName>VOP Division</fullName>
+                <default>false</default>
+                <label>VOP Division</label>
+            </value>
+            <value>
+                <fullName>VOP-CNJ Division</fullName>
+                <default>false</default>
+                <label>VOP-CNJ Division</label>
+            </value>
+            <value>
+                <fullName>Test Queue</fullName>
+                <default>false</default>
+                <label>Test Queue</label>
+            </value>
+            <value>
+                <fullName>Caliper Tech1</fullName>
+                <default>false</default>
+                <label>Caliper Tech1</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

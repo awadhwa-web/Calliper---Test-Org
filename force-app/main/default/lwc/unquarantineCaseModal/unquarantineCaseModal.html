@@ -1,0 +1,86 @@
+<template>
+    <lightning-spinner lwc:if={isLoading} alternative-text="Loading"></lightning-spinner>
+
+    <lightning-card lwc:if={openModal}>
+        <lightning-modal-header label="Unquarantine Case">
+        </lightning-modal-header>
+
+        <lightning-modal-body class="slds-p-top_none modal-body">
+            <!-- Record Type Section -->
+            <lightning-layout>
+                <lightning-layout-item padding="around-small">
+                    <lightning-radio-group name="recordType" label="Record Type(s)" options={recordTypes}
+                        value={recordType} type="radio" onchange={handleRecordTypeChange}>
+                    </lightning-radio-group>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-layout class="slds-grid">
+                <lightning-layout-item size="6" padding="around-small">
+                    <!-- Show Yes/No radio -->
+                    <lightning-radio-group name="casefilterDeletion"
+                        label="Do you want to delete the related Case Filter record?" options={deleteOptions}
+                        value={deleteSelection} type="radio" onchange={handlecasefilterDeletionChange}>
+                    </lightning-radio-group>
+                </lightning-layout-item>
+                <!-- Show Case_Filter lookup -->
+                <lightning-layout-item size="6" padding="around-small">
+                    <lightning-record-view-form record-id={recordId} object-api-name="Case">
+                        <div class="slds-box slds-theme_default">
+                            <lightning-output-field field-name="caliper__Case_Filter__c"></lightning-output-field>
+                        </div>
+                    </lightning-record-view-form>
+                </lightning-layout-item>
+            </lightning-layout>
+
+            <lightning-layout class="slds-grid">
+                <!-- User/Queue Selection Section -->
+                <lightning-layout-item padding="around-small">
+                    <lightning-button-menu icon-name="utility:down" alternative-text="Select"
+                        onselect={handleMenuSelect}>
+                        <lightning-menu-item value="user" label="User"></lightning-menu-item>
+                        <lightning-menu-item value="queue" label="Queue"></lightning-menu-item>
+                    </lightning-button-menu>
+                </lightning-layout-item>
+
+                <!-- User/Queue Section -->
+                <lightning-layout-item padding="around-small" class="slds-form-element__control slds-col slds-grow">
+                    <div class="slds-combobox_container">
+                        <lightning-input type="search" value={selectedSearchItem} onchange={handleInputChange}
+                            placeholder={searchPlaceholder} onblur={handleOnBlur}>
+                        </lightning-input>
+
+                        <template lwc:if={showCombobox}>
+                            <div class="slds-combobox slds-dropdown-trigger slds-dropdown-trigger_click">
+                                <div class="slds-dropdown slds-dropdown_length-5 slds-dropdown_fluid" role="listbox">
+                                    <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                                        <template for:each={autoCompleteOptions} for:item="option">
+                                            <li key={option.Id} class="slds-listbox__item" onclick={handleOptionClick}
+                                                data-id={option.Id}>
+                                                <div class="slds-media slds-listbox__option slds-listbox__option_plain slds-media_small"
+                                                    role="option">
+                                                    <span class="slds-media__figure slds-listbox__option-icon"></span>
+                                                    <span class="slds-media__body">
+                                                        <span class="slds-truncate"
+                                                            title={option.Name}>{option.Name}</span>
+                                                    </span>
+                                                </div>
+                                            </li>
+                                        </template>
+                                    </ul>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </lightning-layout-item>
+            </lightning-layout>
+        </lightning-modal-body>
+
+        <lightning-modal-footer>
+            <lightning-button class="slds-button slds-button_left" label="Cancel" variant="neutral"
+                onclick={handleCancel}></lightning-button>
+            <lightning-button class="slds-button slds-button_right" label="Save" variant="brand"
+                onclick={handleSave}></lightning-button>
+        </lightning-modal-footer>
+    </lightning-card>
+</template>

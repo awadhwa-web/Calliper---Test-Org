@@ -1,0 +1,50 @@
+<template>
+    <lightning-card lwc:if={openModal}>
+        <lightning-card lwc:if={emptyQueue}>
+            <c-illustration-component message={emptyQueueMessage}></c-illustration-component>
+        </lightning-card>
+        <lightning-card lwc:else>
+            <lightning-modal-header label="Filter Out">
+                <hr style="margin-top:1rem;margin-bottom:1rem;">
+                <div class="slds-p-left_small slds-text-align_left">
+                    <ul style="list-style:disc">
+                        <li>Future cases from emails with the details specified below will be automatically quarantined.
+                        </li>
+                        <li>Quarantined cases can be viewed by selecting the 'Quarantined Cases' list view.</li>
+                        <li>Quarantined cases will be automatically deleted after the configured time-frame has elapsed.
+                        </li>
+                    </ul>
+                </div>
+            </lightning-modal-header>
+            <lightning-modal-body class="slds-p-top_none">
+                <div class="container">
+                    <div class="slds-grid slds-wrap">
+                        <div class="slds-size_1-of-1 slds-max-small-size_1-of-1">
+                            <lightning-input label="From Sender:" type="email" name="email" value={suppliedEmail}
+                                onchange={handleEmailChange} required></lightning-input>
+                        </div>
+                        <div class="slds-size_1-of-1 slds-max-small-size_1-of-1 slds-p-top_large">
+                            <lightning-input label="With Subject Containing:" type="text" name="emailsubject"
+                                placeholder="Please enter at least 3 characters." value={subject}
+                                onchange={handleSubjectChange}></lightning-input>
+                            <span class="slds-text-body_small" style="font-style:italic">Tip: Leaving this field blank
+                                filters out ALL cases from this sender.</span>
+                        </div>
+                        <div class="slds-size_1-of-1 slds-max-small-size_1-of-1 slds-p-top_large">
+                            <lightning-dual-listbox label="Block assignment to queues:" id="queues" name="queues"
+                                source-label="Available" selected-label="Selected" value={defaultOptions}
+                                options={blockForQueue} onchange={handleQueueChange} variant="label-stacked"
+                                required></lightning-dual-listbox>
+                        </div>
+                    </div>
+                </div>
+            </lightning-modal-body>
+            <lightning-modal-footer>
+                <lightning-button class="slds-button slds-button_left" label="Cancel" variant="neutral"
+                    onclick={handleCancel}></lightning-button>
+                <lightning-button class="slds-button slds-button_right" label="Save" variant="brand"
+                    onclick={handleSave}></lightning-button>
+            </lightning-modal-footer>
+        </lightning-card>
+    </lightning-card>
+</template>
